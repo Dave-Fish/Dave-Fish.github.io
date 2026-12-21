@@ -1,11 +1,6 @@
 <!DOCTYPE html>
 <html>
-    <style>
-        body{
-            background-color: #222;
-            color: aquamarine;
-        }
-    </style>
+    <link rel="stylesheet" href="almaknack/almaknack.css" />
 <body>
 
 <h1>The audio loop attribute</h1>
@@ -46,6 +41,27 @@
     <source src="Caramella Girls - Caramelldansen Swedish Original Official.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
 </audio>
+
+
+<h1>Music gamble shuffle time</h1>
+<p>Obviously this doesn't include close club music</p>
+<script type="text/javascript">
+    // Source - https://stackoverflow.com/a/2552131
+    // Posted by markcial, modified by community. See post 'Timeline' for change history
+    // Retrieved 2026-12-21, License - CC BY-SA 4.0 
+    // extremely modified
+    
+    nextSong = function(){
+        var songs = ["tps1.mp3", "tps2.mp3", "tps3.mp3", "tps4.mp3", "horseman.mp3"];
+        var songPlayer = document.getElementById('songPlayer');
+        songPlayer.load();
+        songPlayer.src = songs[Math.floor(Math.random() * songs.length)];
+        songPlayer.play();
+    }
+    
+</script>
+<audio id="songPlayer" src="tps4.mp3" onended="nextSong()" autoplay autobuffer controls />
+
 
 
 </body>
