@@ -42,6 +42,10 @@
             }
         }
         console.log(names)
+        cards = document.getElementById("hands").value;
+        document.getElementById("innnn").innerHTML = "";
+
+
 
 
         // populate header row
@@ -70,7 +74,8 @@
 
 
         dealer = names[0];
-        cards = document.getElementById("hands").value;
+        document.getElementById("dealer").innerHTML = dealer;
+        
 
         // Source - https://stackoverflow.com/a/17002049
         // Posted by tymeJV, modified by community. See post 'Timeline' for change history
@@ -93,14 +98,24 @@
         }
 
 
+        
+        names.forEach(element => {
+            var input = document.createElement("input");
+input.type = "number";
+input.className = "css-class-name"; // set the CSS class
+document.body.appendChild(input); // put it into the DOM
+        });
+
 
 
 
 
     }
 </script>
+<div id = innnn>
 <h3>How any hands do you want to start off with?</h3>
 <input id="hands" type="number" value="10" min="1" max="30"/>
+
 <h2 class="center">What are your player's names?</h2>
 <h3 class="center">Fill in as many as you need, leave the rest blank.</h3>
 <h3 class="center">Remember to go around the table clockwise!</h3>
@@ -114,6 +129,8 @@
 <input name="player8" type="text" class="player" class="center" placeholder="Player 8"/>
 <input name="player9" type="text" class="player" class="center" placeholder="Player 9"/>
 <button type="button" onclick="waaaa()" class="center">Done</button>
+</div>
+<h2 id="dealer"></h2>
 <p id="headerRow">suit.dealer</p>
 
 </body>
