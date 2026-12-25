@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="author" content="Dave Davies" />
+  <meta name="viewport"
+    content="width=device-width, height=device-height, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Jon and Liz Wist</title>
+  <link rel="icon" type="image/png" href="face emoji copy.png" />
+  <link rel="stylesheet" href="almaknack/almaknack.css" />
+  <style>
+    body {
+      font-family: monospace;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Jon and Liz Wist Scoresheet</h1>
+  <p>
+    This is a page used to input scores from a game my family calls "Jon and
+    Liz Wist". It probably exists under another name but we've named it after
+    the people who taught it to us (they are very cool people). The game is
+    played in a series of rounds, where the amount of cards each player has
+    decreases to 1, then goes up to the original number. The default amount of
+    cards to start with is 10. You deal out that number of card, and then,
+    starting left of the dealer, each player guesses how many hands they're
+    going to win that round. Each hand involves placing one card in the centre
+    of the table, clockwise from whoever goes first. A hand is won by either
+    having the highest card of the suit of the card that was played first, or
+    the hghest trump suit card. The trump suit is determined by turning over
+    the top card on the deck, before predictions. If you have the suit that
+    was first played in each round, you must play with a card of that suit.
+    Otherwise, you may play any card, trump or otherwise. At the end of the
+    round, when all cards have been played, count how many hands you have won.
+    If the amount of hands won is the same as the prediction, your score is
+    +hands won, +10 extra points. If you didn't get what you predicted, your
+    score is just +hands won. Highst score at the end wins!
+  </p>
+
+  <script>
+    function waaaa() {
+      var collection = document.getElementsByClassName("player1");
+      for (let i = 0; i < collection.length; i++) {
+        collection[i].innerHTML = document.getElementById("player1in").value;
+      }
+      var collection = document.getElementsByClassName("player2");
+      for (let i = 0; i < collection.length; i++) {
+        collection[i].innerHTML = document.getElementById("player2in").value;
+      }
+
+      p1total = 0;
+      p2total = 0;
+
+      // suits1 = document.getElementById("suits1").value;
+      // if(suits1 != "not"){
+      //   p1g1 = parseInt(document.getElementById("p1g1").value);
+      // p1s1 = parseInt(document.getElementById("p1s1").value);
+      // if (p1g1 == p1s1){
+      //   p1total+= 10;
+      // }
+      // p1total += p1s1;
+      // document.getElementById("p1t1").innerHTML = p1total;
+      // }
+
+      suits1 = document.getElementById("suits1").value;
+      if (suits1 != "not") {
+        p1g1 = parseInt(document.getElementById("p1g1").value);
+        p1s1 = parseInt(document.getElementById("p1s1").value);
+        if (p1g1 == p1s1) {
+          p1total += 10;
+        }
+        p1total += p1s1;
+        document.getElementById("p1t1").innerHTML = p1total;
+      }
+
+      suits2 = document.getElementById("suits2").value;
+      if (suits2 != "not") {
+        p1g2 = parseInt(document.getElementById("p1g2").value);
+        p1s2 = parseInt(document.getElementById("p1s2").value);
+        if (p1g2 == p1s2) {
+          p1total += 10;
+        }
+        p1total += p1s2;
+        document.getElementById("p1t2").innerHTML = p1total;
+      }
+
+      suits3 = document.getElementById("suits3").value;
+      if (suits3 != "not") {
+        p1g3 = parseInt(document.getElementById("p1g3").value);
+        p1s3 = parseInt(document.getElementById("p1s3").value);
+        if (p1g3 == p1s3) {
+          p1total += 10;
+        }
+        p1total += p1s3;
+        document.getElementById("p1t3").innerHTML = p1total;
+      }
+
+      suits4 = document.getElementById("suits4").value;
+      if (suits4 != "not") {
+        p1g4 = parseInt(document.getElementById("p1g4").value);
+        p1s4 = parseInt(document.getElementById("p1s4").value);
+        if (p1g4 == p1s4) {
+          p1total += 10;
+        }
+        p1total += p1s4;
+        document.getElementById("p1t4").innerHTML = p1total;
+      }
+
+      suits5 = document.getElementById("suits5").value;
+      if (suits5 != "not") {
+        p1g5 = parseInt(document.getElementById("p1g5").value);
+        p1s5 = parseInt(document.getElementById("p1s5").value);
+        if (p1g5 == p1s5) {
+          p1total += 10;
+        }
+        p1total += p1s5;
+        document.getElementById("p1t5").innerHTML = p1total;
+      }
+
+      suits6 = document.getElementById("suits6").value;
+      if (suits6 != "not") {
+        p1g6 = parseInt(document.getElementById("p1g6").value);
+        p1s6 = parseInt(document.getElementById("p1s6").value);
+        if (p1g6 == p1s6) {
+          p1total += 10;
+        }
+        p1total += p1s6;
+        document.getElementById("p1t6").innerHTML = p1total;
+      }
+
+      suits7 = document.getElementById("suits7").value;
+      if (suits7 != "not") {
+        p1g7 = parseInt(document.getElementById("p1g7").value);
+        p1s7 = parseInt(document.getElementById("p1s7").value);
+        if (p1g7 == p1s7) {
+          p1total += 10;
+        }
+        p1total += p1s7;
+        document.getElementById("p1t7").innerHTML = p1total;
+      }
+
+      suits8 = document.getElementById("suits8").value;
+      if (suits8 != "not") {
+        p1g8 = parseInt(document.getElementById("p1g8").value);
+        p1s8 = parseInt(document.getElementById("p1s8").value);
+        if (p1g8 == p1s8) {
+          p1total += 10;
+        }
+        p1total += p1s8;
+        document.getElementById("p1t8").innerHTML = p1total;
+      }
+
+      suits9 = document.getElementById("suits9").value;
+      if (suits9 != "not") {
+        p1g9 = parseInt(document.getElementById("p1g9").value);
+        p1s9 = parseInt(document.getElementById("p1s9").value);
+        if (p1g9 == p1s9) {
+          p1total += 10;
+        }
+        p1total += p1s9;
+        document.getElementById("p1t9").innerHTML = p1total;
+      }
+
+      suits10 = document.getElementById("suits10").value;
+      if (suits10 != "not") {
+        p1g10 = parseInt(document.getElementById("p1g10").value);
+        p1s10 = parseInt(document.getElementById("p1s10").value);
+        if (p1g10 == p1s10) {
+          p1total += 10;
+        }
+        p1total += p1s10;
+        document.getElementById("p1t10").innerHTML = p1total;
+      }
+
+      suits11 = document.getElementById("suits11").value;
+      if (suits11 != "not") {
+        p1g11 = parseInt(document.getElementById("p1g11").value);
+        p1s11 = parseInt(document.getElementById("p1s11").value);
+        if (p1g11 == p1s11) {
+          p1total += 10;
+        }
+        p1total += p1s11;
+        document.getElementById("p1t11").innerHTML = p1total;
+      }
+
+      suits12 = document.getElementById("suits12").value;
+      if (suits12 != "not") {
+        p1g12 = parseInt(document.getElementById("p1g12").value);
+        p1s12 = parseInt(document.getElementById("p1s12").value);
+        if (p1g12 == p1s12) {
+          p1total += 10;
+        }
+        p1total += p1s12;
+        document.getElementById("p1t12").innerHTML = p1total;
+      }
+
+      suits13 = document.getElementById("suits13").value;
+      if (suits13 != "not") {
+        p1g13 = parseInt(document.getElementById("p1g13").value);
+        p1s13 = parseInt(document.getElementById("p1s13").value);
+        if (p1g13 == p1s13) {
+          p1total += 10;
+        }
+        p1total += p1s13;
+        document.getElementById("p1t13").innerHTML = p1total;
+      }
+
+      suits14 = document.getElementById("suits14").value;
+      if (suits14 != "not") {
+        p1g14 = parseInt(document.getElementById("p1g14").value);
+        p1s14 = parseInt(document.getElementById("p1s14").value);
+        if (p1g14 == p1s14) {
+          p1total += 10;
+        }
+        p1total += p1s14;
+        document.getElementById("p1t14").innerHTML = p1total;
+      }
+
+      suits15 = document.getElementById("suits15").value;
+      if (suits15 != "not") {
+        p1g15 = parseInt(document.getElementById("p1g15").value);
+        p1s15 = parseInt(document.getElementById("p1s15").value);
+        if (p1g15 == p1s15) {
+          p1total += 10;
+        }
+        p1total += p1s15;
+        document.getElementById("p1t15").innerHTML = p1total;
+      }
+
+      suits16 = document.getElementById("suits16").value;
+      if (suits16 != "not") {
+        p1g16 = parseInt(document.getElementById("p1g16").value);
+        p1s16 = parseInt(document.getElementById("p1s16").value);
+        if (p1g16 == p1s16) {
+          p1total += 10;
+        }
+        p1total += p1s16;
+        document.getElementById("p1t16").innerHTML = p1total;
+      }
+
+      suits17 = document.getElementById("suits17").value;
+      if (suits17 != "not") {
+        p1g17 = parseInt(document.getElementById("p1g17").value);
+        p1s17 = parseInt(document.getElementById("p1s17").value);
+        if (p1g17 == p1s17) {
+          p1total += 10;
+        }
+        p1total += p1s17;
+        document.getElementById("p1t17").innerHTML = p1total;
+      }
+
+      suits18 = document.getElementById("suits18").value;
+      if (suits18 != "not") {
+        p1g18 = parseInt(document.getElementById("p1g18").value);
+        p1s18 = parseInt(document.getElementById("p1s18").value);
+        if (p1g18 == p1s18) {
+          p1total += 10;
+        }
+        p1total += p1s18;
+        document.getElementById("p1t18").innerHTML = p1total;
+      }
+
+      suits19 = document.getElementById("suits19").value;
+      if (suits19 != "not") {
+        p1g19 = parseInt(document.getElementById("p1g19").value);
+        p1s19 = parseInt(document.getElementById("p1s19").value);
+        if (p1g19 == p1s19) {
+          p1total += 10;
+        }
+        p1total += p1s19;
+        document.getElementById("p1t19").innerHTML = p1total;
+      }
+
+      suits1 = document.getElementById("suits1").value;
+      if (suits1 != "not") {
+        p2g1 = parseInt(document.getElementById("p2g1").value);
+        p2s1 = parseInt(document.getElementById("p2s1").value);
+        if (p2g1 == p2s1) {
+          p2total += 10;
+        }
+        console.log(p2total)
+        p2total += p2s1;
+        document.getElementById("p2t1").innerHTML = p2total;
+      }
+
+      suits2 = document.getElementById("suits2").value;
+      if (suits2 != "not") {
+        p2g2 = parseInt(document.getElementById("p2g2").value);
+        p2s2 = parseInt(document.getElementById("p2s2").value);
+        if (p2g2 == p2s2) {
+          p2total += 10;
+        }
+        p2total += p2s2;
+        document.getElementById("p2t2").innerHTML = p2total;
+      }
+
+      suits3 = document.getElementById("suits3").value;
+      if (suits3 != "not") {
+        p2g3 = parseInt(document.getElementById("p2g3").value);
+        p2s3 = parseInt(document.getElementById("p2s3").value);
+        if (p2g3 == p2s3) {
+          p2total += 10;
+        }
+        p2total += p2s3;
+        document.getElementById("p2t3").innerHTML = p2total;
+      }
+
+      suits4 = document.getElementById("suits4").value;
+      if (suits4 != "not") {
+        p2g4 = parseInt(document.getElementById("p2g4").value);
+        p2s4 = parseInt(document.getElementById("p2s4").value);
+        if (p2g4 == p2s4) {
+          p2total += 10;
+        }
+        p2total += p2s4;
+        document.getElementById("p2t4").innerHTML = p2total;
+      }
+
+      suits5 = document.getElementById("suits5").value;
+      if (suits5 != "not") {
+        p2g5 = parseInt(document.getElementById("p2g5").value);
+        p2s5 = parseInt(document.getElementById("p2s5").value);
+        if (p2g5 == p2s5) {
+          p2total += 10;
+        }
+        p2total += p2s5;
+        document.getElementById("p2t5").innerHTML = p2total;
+      }
+
+      suits6 = document.getElementById("suits6").value;
+      if (suits6 != "not") {
+        p2g6 = parseInt(document.getElementById("p2g6").value);
+        p2s6 = parseInt(document.getElementById("p2s6").value);
+        if (p2g6 == p2s6) {
+          p2total += 10;
+        }
+        p2total += p2s6;
+        document.getElementById("p2t6").innerHTML = p2total;
+      }
+
+      suits7 = document.getElementById("suits7").value;
+      if (suits7 != "not") {
+        p2g7 = parseInt(document.getElementById("p2g7").value);
+        p2s7 = parseInt(document.getElementById("p2s7").value);
+        if (p2g7 == p2s7) {
+          p2total += 10;
+        }
+        p2total += p2s7;
+        document.getElementById("p2t7").innerHTML = p2total;
+      }
+
+      suits8 = document.getElementById("suits8").value;
+      if (suits8 != "not") {
+        p2g8 = parseInt(document.getElementById("p2g8").value);
+        p2s8 = parseInt(document.getElementById("p2s8").value);
+        if (p2g8 == p2s8) {
+          p2total += 10;
+        }
+        p2total += p2s8;
+        document.getElementById("p2t8").innerHTML = p2total;
+      }
+
+      suits9 = document.getElementById("suits9").value;
+      if (suits9 != "not") {
+        p2g9 = parseInt(document.getElementById("p2g9").value);
+        p2s9 = parseInt(document.getElementById("p2s9").value);
+        if (p2g9 == p2s9) {
+          p2total += 10;
+        }
+        p2total += p2s9;
+        document.getElementById("p2t9").innerHTML = p2total;
+      }
+
+      suits10 = document.getElementById("suits10").value;
+      if (suits10 != "not") {
+        p2g10 = parseInt(document.getElementById("p2g10").value);
+        p2s10 = parseInt(document.getElementById("p2s10").value);
+        if (p2g10 == p2s10) {
+          p2total += 10;
+        }
+        p2total += p2s10;
+        document.getElementById("p2t10").innerHTML = p2total;
+      }
+
+      suits11 = document.getElementById("suits11").value;
+      if (suits11 != "not") {
+        p2g11 = parseInt(document.getElementById("p2g11").value);
+        p2s11 = parseInt(document.getElementById("p2s11").value);
+        if (p2g11 == p2s11) {
+          p2total += 10;
+        }
+        p2total += p2s11;
+        document.getElementById("p2t11").innerHTML = p2total;
+      }
+
+      suits12 = document.getElementById("suits12").value;
+      if (suits12 != "not") {
+        p2g12 = parseInt(document.getElementById("p2g12").value);
+        p2s12 = parseInt(document.getElementById("p2s12").value);
+        if (p2g12 == p2s12) {
+          p2total += 10;
+        }
+        p2total += p2s12;
+        document.getElementById("p2t12").innerHTML = p2total;
+      }
+
+      suits13 = document.getElementById("suits13").value;
+      if (suits13 != "not") {
+        p2g13 = parseInt(document.getElementById("p2g13").value);
+        p2s13 = parseInt(document.getElementById("p2s13").value);
+        if (p2g13 == p2s13) {
+          p2total += 10;
+        }
+        p2total += p2s13;
+        document.getElementById("p2t13").innerHTML = p2total;
+      }
+
+      suits14 = document.getElementById("suits14").value;
+      if (suits14 != "not") {
+        p2g14 = parseInt(document.getElementById("p2g14").value);
+        p2s14 = parseInt(document.getElementById("p2s14").value);
+        if (p2g14 == p2s14) {
+          p2total += 10;
+        }
+        p2total += p2s14;
+        document.getElementById("p2t14").innerHTML = p2total;
+      }
+
+      suits15 = document.getElementById("suits15").value;
+      if (suits15 != "not") {
+        p2g15 = parseInt(document.getElementById("p2g15").value);
+        p2s15 = parseInt(document.getElementById("p2s15").value);
+        if (p2g15 == p2s15) {
+          p2total += 10;
+        }
+        p2total += p2s15;
+        document.getElementById("p2t15").innerHTML = p2total;
+      }
+
+      suits16 = document.getElementById("suits16").value;
+      if (suits16 != "not") {
+        p2g16 = parseInt(document.getElementById("p2g16").value);
+        p2s16 = parseInt(document.getElementById("p2s16").value);
+        if (p2g16 == p2s16) {
+          p2total += 10;
+        }
+        p2total += p2s16;
+        document.getElementById("p2t16").innerHTML = p2total;
+      }
+
+      suits17 = document.getElementById("suits17").value;
+      if (suits17 != "not") {
+        p2g17 = parseInt(document.getElementById("p2g17").value);
+        p2s17 = parseInt(document.getElementById("p2s17").value);
+        if (p2g17 == p2s17) {
+          p2total += 10;
+        }
+        p2total += p2s17;
+        document.getElementById("p2t17").innerHTML = p2total;
+      }
+
+      suits18 = document.getElementById("suits18").value;
+      if (suits18 != "not") {
+        p2g18 = parseInt(document.getElementById("p2g18").value);
+        p2s18 = parseInt(document.getElementById("p2s18").value);
+        if (p2g18 == p2s18) {
+          p2total += 10;
+        }
+        p2total += p2s18;
+        document.getElementById("p2t18").innerHTML = p2total;
+      }
+
+      suits19 = document.getElementById("suits19").value;
+      if (suits19 != "not") {
+        p2g19 = parseInt(document.getElementById("p2g19").value);
+        p2s19 = parseInt(document.getElementById("p2s19").value);
+        if (p2g19 == p2s19) {
+          p2total += 10;
+        }
+        p2total += p2s19;
+        document.getElementById("p2t19").innerHTML = p2total;
+      }
+
+      
+      
+      noneCount = 0;
+      clubsCount = 0;
+      spadesCount = 0;
+      diamondsCount = 0;
+      heartsCount = 0;
+      if (document.getElementById("suits1").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits1").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits1").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits1").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits1").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits2").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits2").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits2").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits2").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits2").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits3").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits3").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits3").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits3").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits3").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits4").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits4").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits4").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits4").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits4").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits5").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits5").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits5").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits5").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits5").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits6").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits6").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits6").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits6").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits6").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits7").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits7").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits7").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits7").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits7").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits8").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits8").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits8").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits8").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits8").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits9").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits9").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits9").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits9").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits9").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits10").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits10").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits10").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits10").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits10").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits11").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits11").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits11").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits11").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits11").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits12").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits12").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits12").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits12").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits12").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits13").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits13").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits13").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits13").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits13").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits14").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits14").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits14").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits14").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits14").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits15").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits15").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits15").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits15").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits15").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits16").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits16").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits16").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits16").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits16").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits17").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits17").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits17").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits17").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits17").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits18").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits18").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits18").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits18").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits18").value == "hearts"){
+        heartsCount++;
+      }
+
+
+if (document.getElementById("suits19").value == "none"){
+        noneCount++;
+      }
+      if (document.getElementById("suits19").value == "clubs"){
+        clubsCount++;
+      }
+      if (document.getElementById("suits19").value == "spades"){
+        spadesCount++;
+      }
+      if (document.getElementById("suits19").value == "diamonds"){
+        diamondsCount++;
+      }
+      if (document.getElementById("suits19").value == "hearts"){
+        heartsCount++;
+      }
+
+      document.getElementById("noneCount").innerHTML = "❎"+noneCount.toString();
+      document.getElementById("diamondsCount").innerHTML = "♦️"+diamondsCount.toString();
+      document.getElementById("heartsCount").innerHTML = "♥️"+heartsCount.toString();
+      document.getElementById("clubsCount").innerHTML = "♣️"+clubsCount.toString();
+      document.getElementById("spadesCount").innerHTML = "♠️"+spadesCount.toString();
+
+
+      p1under = 0;
+      p1right = 0;
+      p1over = 0;
+      p2under = 0;
+      p2right = 0;
+      p2over = 0;
+
+      p1g1 = document.getElementById("p1g1").value;
+      p1s1 = document.getElementById("p1s1").value;
+      if (p1g1 < p1s1){
+        p1under++;
+      }if (p1g1 == p1s1){
+        p1right++;
+      }if (p1g1 > p1s1){
+        p1over++;
+      }
+
+p1g2 = document.getElementById("p1g2").value;
+      p1s2 = document.getElementById("p1s2").value;
+      if (p1g2 < p1s2){
+        p1under++;
+      }if (p1g2 == p1s2){
+        p1right++;
+      }if (p1g2 > p1s2){
+        p1over++;
+      }
+
+p1g3 = document.getElementById("p1g3").value;
+      p1s3 = document.getElementById("p1s3").value;
+      if (p1g3 < p1s3){
+        p1under++;
+      }if (p1g3 == p1s3){
+        p1right++;
+      }if (p1g3 > p1s3){
+        p1over++;
+      }
+
+p1g4 = document.getElementById("p1g4").value;
+      p1s4 = document.getElementById("p1s4").value;
+      if (p1g4 < p1s4){
+        p1under++;
+      }if (p1g4 == p1s4){
+        p1right++;
+      }if (p1g4 > p1s4){
+        p1over++;
+      }
+
+p1g5 = document.getElementById("p1g5").value;
+      p1s5 = document.getElementById("p1s5").value;
+      if (p1g5 < p1s5){
+        p1under++;
+      }if (p1g5 == p1s5){
+        p1right++;
+      }if (p1g5 > p1s5){
+        p1over++;
+      }
+
+p1g6 = document.getElementById("p1g6").value;
+      p1s6 = document.getElementById("p1s6").value;
+      if (p1g6 < p1s6){
+        p1under++;
+      }if (p1g6 == p1s6){
+        p1right++;
+      }if (p1g6 > p1s6){
+        p1over++;
+      }
+
+p1g7 = document.getElementById("p1g7").value;
+      p1s7 = document.getElementById("p1s7").value;
+      if (p1g7 < p1s7){
+        p1under++;
+      }if (p1g7 == p1s7){
+        p1right++;
+      }if (p1g7 > p1s7){
+        p1over++;
+      }
+
+p1g8 = document.getElementById("p1g8").value;
+      p1s8 = document.getElementById("p1s8").value;
+      if (p1g8 < p1s8){
+        p1under++;
+      }if (p1g8 == p1s8){
+        p1right++;
+      }if (p1g8 > p1s8){
+        p1over++;
+      }
+
+p1g9 = document.getElementById("p1g9").value;
+      p1s9 = document.getElementById("p1s9").value;
+      if (p1g9 < p1s9){
+        p1under++;
+      }if (p1g9 == p1s9){
+        p1right++;
+      }if (p1g9 > p1s9){
+        p1over++;
+      }
+
+p1g10 = document.getElementById("p1g10").value;
+      p1s10 = document.getElementById("p1s10").value;
+      if (p1g10 < p1s10){
+        p1under++;
+      }if (p1g10 == p1s10){
+        p1right++;
+      }if (p1g10 > p1s10){
+        p1over++;
+      }
+
+p1g11 = document.getElementById("p1g11").value;
+      p1s11 = document.getElementById("p1s11").value;
+      if (p1g11 < p1s11){
+        p1under++;
+      }if (p1g11 == p1s11){
+        p1right++;
+      }if (p1g11 > p1s11){
+        p1over++;
+      }
+
+p1g12 = document.getElementById("p1g12").value;
+      p1s12 = document.getElementById("p1s12").value;
+      if (p1g12 < p1s12){
+        p1under++;
+      }if (p1g12 == p1s12){
+        p1right++;
+      }if (p1g12 > p1s12){
+        p1over++;
+      }
+
+p1g13 = document.getElementById("p1g13").value;
+      p1s13 = document.getElementById("p1s13").value;
+      if (p1g13 < p1s13){
+        p1under++;
+      }if (p1g13 == p1s13){
+        p1right++;
+      }if (p1g13 > p1s13){
+        p1over++;
+      }
+
+p1g14 = document.getElementById("p1g14").value;
+      p1s14 = document.getElementById("p1s14").value;
+      if (p1g14 < p1s14){
+        p1under++;
+      }if (p1g14 == p1s14){
+        p1right++;
+      }if (p1g14 > p1s14){
+        p1over++;
+      }
+
+p1g15 = document.getElementById("p1g15").value;
+      p1s15 = document.getElementById("p1s15").value;
+      if (p1g15 < p1s15){
+        p1under++;
+      }if (p1g15 == p1s15){
+        p1right++;
+      }if (p1g15 > p1s15){
+        p1over++;
+      }
+
+p1g16 = document.getElementById("p1g16").value;
+      p1s16 = document.getElementById("p1s16").value;
+      if (p1g16 < p1s16){
+        p1under++;
+      }if (p1g16 == p1s16){
+        p1right++;
+      }if (p1g16 > p1s16){
+        p1over++;
+      }
+
+p1g17 = document.getElementById("p1g17").value;
+      p1s17 = document.getElementById("p1s17").value;
+      if (p1g17 < p1s17){
+        p1under++;
+      }if (p1g17 == p1s17){
+        p1right++;
+      }if (p1g17 > p1s17){
+        p1over++;
+      }
+
+p1g18 = document.getElementById("p1g18").value;
+      p1s18 = document.getElementById("p1s18").value;
+      if (p1g18 < p1s18){
+        p1under++;
+      }if (p1g18 == p1s18){
+        p1right++;
+      }if (p1g18 > p1s18){
+        p1over++;
+      }
+
+p1g19 = document.getElementById("p1g19").value;
+      p1s19 = document.getElementById("p1s19").value;
+      if (p1g19 < p1s19){
+        p1under++;
+      }if (p1g19 == p1s19){
+        p1right++;
+      }if (p1g19 > p1s19){
+        p1over++;
+      }
+
+p2g1 = document.getElementById("p2g1").value;
+      p2s1 = document.getElementById("p2s1").value;
+      if (p2g1 < p2s1){
+        p2under++;
+      }if (p2g1 == p2s1){
+        p2right++;
+      }if (p2g1 > p2s1){
+        p2over++;
+      }
+
+p2g2 = document.getElementById("p2g2").value;
+      p2s2 = document.getElementById("p2s2").value;
+      if (p2g2 < p2s2){
+        p2under++;
+      }if (p2g2 == p2s2){
+        p2right++;
+      }if (p2g2 > p2s2){
+        p2over++;
+      }
+
+p2g3 = document.getElementById("p2g3").value;
+      p2s3 = document.getElementById("p2s3").value;
+      if (p2g3 < p2s3){
+        p2under++;
+      }if (p2g3 == p2s3){
+        p2right++;
+      }if (p2g3 > p2s3){
+        p2over++;
+      }
+
+p2g4 = document.getElementById("p2g4").value;
+      p2s4 = document.getElementById("p2s4").value;
+      if (p2g4 < p2s4){
+        p2under++;
+      }if (p2g4 == p2s4){
+        p2right++;
+      }if (p2g4 > p2s4){
+        p2over++;
+      }
+
+p2g5 = document.getElementById("p2g5").value;
+      p2s5 = document.getElementById("p2s5").value;
+      if (p2g5 < p2s5){
+        p2under++;
+      }if (p2g5 == p2s5){
+        p2right++;
+      }if (p2g5 > p2s5){
+        p2over++;
+      }
+
+p2g6 = document.getElementById("p2g6").value;
+      p2s6 = document.getElementById("p2s6").value;
+      if (p2g6 < p2s6){
+        p2under++;
+      }if (p2g6 == p2s6){
+        p2right++;
+      }if (p2g6 > p2s6){
+        p2over++;
+      }
+
+p2g7 = document.getElementById("p2g7").value;
+      p2s7 = document.getElementById("p2s7").value;
+      if (p2g7 < p2s7){
+        p2under++;
+      }if (p2g7 == p2s7){
+        p2right++;
+      }if (p2g7 > p2s7){
+        p2over++;
+      }
+
+p2g8 = document.getElementById("p2g8").value;
+      p2s8 = document.getElementById("p2s8").value;
+      if (p2g8 < p2s8){
+        p2under++;
+      }if (p2g8 == p2s8){
+        p2right++;
+      }if (p2g8 > p2s8){
+        p2over++;
+      }
+
+p2g9 = document.getElementById("p2g9").value;
+      p2s9 = document.getElementById("p2s9").value;
+      if (p2g9 < p2s9){
+        p2under++;
+      }if (p2g9 == p2s9){
+        p2right++;
+      }if (p2g9 > p2s9){
+        p2over++;
+      }
+
+p2g10 = document.getElementById("p2g10").value;
+      p2s10 = document.getElementById("p2s10").value;
+      if (p2g10 < p2s10){
+        p2under++;
+      }if (p2g10 == p2s10){
+        p2right++;
+      }if (p2g10 > p2s10){
+        p2over++;
+      }
+
+p2g11 = document.getElementById("p2g11").value;
+      p2s11 = document.getElementById("p2s11").value;
+      if (p2g11 < p2s11){
+        p2under++;
+      }if (p2g11 == p2s11){
+        p2right++;
+      }if (p2g11 > p2s11){
+        p2over++;
+      }
+
+p2g12 = document.getElementById("p2g12").value;
+      p2s12 = document.getElementById("p2s12").value;
+      if (p2g12 < p2s12){
+        p2under++;
+      }if (p2g12 == p2s12){
+        p2right++;
+      }if (p2g12 > p2s12){
+        p2over++;
+      }
+
+p2g13 = document.getElementById("p2g13").value;
+      p2s13 = document.getElementById("p2s13").value;
+      if (p2g13 < p2s13){
+        p2under++;
+      }if (p2g13 == p2s13){
+        p2right++;
+      }if (p2g13 > p2s13){
+        p2over++;
+      }
+
+p2g14 = document.getElementById("p2g14").value;
+      p2s14 = document.getElementById("p2s14").value;
+      if (p2g14 < p2s14){
+        p2under++;
+      }if (p2g14 == p2s14){
+        p2right++;
+      }if (p2g14 > p2s14){
+        p2over++;
+      }
+
+p2g15 = document.getElementById("p2g15").value;
+      p2s15 = document.getElementById("p2s15").value;
+      if (p2g15 < p2s15){
+        p2under++;
+      }if (p2g15 == p2s15){
+        p2right++;
+      }if (p2g15 > p2s15){
+        p2over++;
+      }
+
+p2g16 = document.getElementById("p2g16").value;
+      p2s16 = document.getElementById("p2s16").value;
+      if (p2g16 < p2s16){
+        p2under++;
+      }if (p2g16 == p2s16){
+        p2right++;
+      }if (p2g16 > p2s16){
+        p2over++;
+      }
+
+p2g17 = document.getElementById("p2g17").value;
+      p2s17 = document.getElementById("p2s17").value;
+      if (p2g17 < p2s17){
+        p2under++;
+      }if (p2g17 == p2s17){
+        p2right++;
+      }if (p2g17 > p2s17){
+        p2over++;
+      }
+
+p2g18 = document.getElementById("p2g18").value;
+      p2s18 = document.getElementById("p2s18").value;
+      if (p2g18 < p2s18){
+        p2under++;
+      }if (p2g18 == p2s18){
+        p2right++;
+      }if (p2g18 > p2s18){
+        p2over++;
+      }
+
+p2g19 = document.getElementById("p2g19").value;
+      p2s19 = document.getElementById("p2s19").value;
+      if (p2g19 < p2s19){
+        p2under++;
+      }if (p2g19 == p2s19){
+        p2right++;
+      }if (p2g19 > p2s19){
+        p2over++;
+      }
+
+
+
+      document.getElementById("p1right").innerHTML = p1under.toString()+" under, "+p1right.toString()+" right, "+p1over.toString()+" over";
+
+      document.getElementById("p2right").innerHTML = p2under.toString()+" under, "+p2right.toString()+" right, "+p2over.toString()+" over";
+
+  
+
+    }
+  </script>
+  <h2 class="center">What are your player's names?</h2>
+  <h3 class="center">Fill in as many as you need, leave the rest blank.</h3>
+  <h3 class="center">Remember to go around the table clockwise!</h3>
+  <input name="player1" type="text" class="player" class="center" placeholder="Player 1" id="player1in" />
+  <input name="player2" type="text" class="player" class="center" placeholder="Player 2" id="player2in" />
+  <button type="button" onclick="waaaa()" class="center">Update</button>
+
+  <div style="overflow-x: auto">
+    <table>
+      <thead>
+        <tr>
+          <th>Hand</th>
+          <th>Dealer</th>
+          <th>Suit</th>
+          <th>Prediction</th>
+          <th>Got</th>
+          <th>Score</th>
+          <th>Prediction</th>
+          <th>Got</th>
+          <th>Score</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td class="player1"></td>
+          <td></td>
+          <td></td>
+          <td class="player2"></td>
+          <td></td>
+        </tr><tr>
+          <td>10</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits1">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g1" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s1" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t1"></p></td>
+        <td><input id="p2g1" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s1" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t1"></p></td>
+      </tr>
+<tr>
+          <td>9</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits2">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g2" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s2" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t2"></p></td>
+        <td><input id="p2g2" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s2" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t2"></p></td>
+      </tr>
+<tr>
+          <td>8</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits3">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g3" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s3" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t3"></p></td>
+        <td><input id="p2g3" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s3" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t3"></p></td>
+      </tr>
+<tr>
+          <td>7</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits4">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g4" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s4" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t4"></p></td>
+        <td><input id="p2g4" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s4" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t4"></p></td>
+      </tr>
+<tr>
+          <td>6</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits5">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g5" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s5" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t5"></p></td>
+        <td><input id="p2g5" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s5" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t5"></p></td>
+      </tr>
+<tr>
+          <td>5</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits6">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g6" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s6" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t6"></p></td>
+        <td><input id="p2g6" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s6" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t6"></p></td>
+      </tr>
+<tr>
+          <td>4</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits7">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g7" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s7" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t7"></p></td>
+        <td><input id="p2g7" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s7" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t7"></p></td>
+      </tr>
+<tr>
+          <td>3</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits8">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g8" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s8" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t8"></p></td>
+        <td><input id="p2g8" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s8" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t8"></p></td>
+      </tr>
+<tr>
+          <td>2</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits9">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g9" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s9" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t9"></p></td>
+        <td><input id="p2g9" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s9" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t9"></p></td>
+      </tr>
+<tr>
+          <td>1</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits10">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g10" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s10" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t10"></p></td>
+        <td><input id="p2g10" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s10" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t10"></p></td>
+      </tr>
+<tr>
+          <td>2</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits11">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g11" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s11" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t11"></p></td>
+        <td><input id="p2g11" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s11" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t11"></p></td>
+      </tr>
+<tr>
+          <td>3</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits12">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g12" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s12" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t12"></p></td>
+        <td><input id="p2g12" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s12" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t12"></p></td>
+      </tr>
+<tr>
+          <td>4</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits13">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g13" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s13" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t13"></p></td>
+        <td><input id="p2g13" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s13" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t13"></p></td>
+      </tr>
+<tr>
+          <td>5</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits14">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g14" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s14" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t14"></p></td>
+        <td><input id="p2g14" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s14" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t14"></p></td>
+      </tr>
+<tr>
+          <td>6</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits15">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g15" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s15" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t15"></p></td>
+        <td><input id="p2g15" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s15" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t15"></p></td>
+      </tr>
+<tr>
+          <td>7</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits16">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g16" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s16" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t16"></p></td>
+        <td><input id="p2g16" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s16" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t16"></p></td>
+      </tr>
+<tr>
+          <td>8</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits17">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g17" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s17" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t17"></p></td>
+        <td><input id="p2g17" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s17" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t17"></p></td>
+      </tr>
+<tr>
+          <td>9</td>
+        <td class="player2"></td>
+        <td><select name="suits" id="suits18">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g18" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s18" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t18"></p></td>
+        <td><input id="p2g18" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s18" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t18"></p></td>
+      </tr>
+<tr>
+          <td>10</td>
+        <td class="player1"></td>
+        <td><select name="suits" id="suits19">
+          <option value="not">-</option>
+          <option value="none">❎</option>
+          <option value="clubs">♣️</option>
+          <option value="spades">♠️</option>
+          <option value="diamonds">♦️</option>
+          <option value="hearts">♥️</option>
+        </select></td>
+        <td><input id="p1g19" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p1s19" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p1t19"></p></td>
+        <td><input id="p2g19" type="number" value="0" min="0" max="10"/></td>
+        <td><input id="p2s19" type="number" value="0" min="0" max="10"/></td>
+        <td><p id="p2t19"></p></td>
+      </tr>
+      </tbody>
+      <tfoot>
+        <!-- <tr>
+          <td>How</td>
+          <td>Many</td>
+          <td>Right</td>
+          <td></td>
+          <td id="p1correct"></td>
+          <td></td>
+          <td></td>
+          <td id="p2correct"></td>
+          <td></td>
+          <td></td>
+          <td id="p3correct"></td>
+          <td></td>
+        </tr> -->
+
+        <!-- <tr>
+          <td>Avg</td>
+          <td>Points</td>
+          <td></td>
+          <td></td>
+          <td id="p1av"></td>
+          <td></td>
+          <td></td>
+          <td id="p2av"></td>
+          <td></td>
+          <td></td>
+          <td id="p3av"></td>
+          <td></td>
+        </tr> -->
+
+        <!-- <tr>
+          <td>Trumps</td>
+          <td></td>
+          <td>❎</td>
+          <td id="noneCount"></td>
+          <td>♣️</td>
+          <td id="clubsCount"></td>
+          <td>♠️</td>
+          <td id="spadesCount"></td>
+          <td>♦️</td>
+          <td id="diamondsCount"></td>
+          <td>♥️</td>
+          <td id="heartsCount"></td>
+        </tr> -->
+
+        <!-- <tr>
+          <td>Guesses</td>
+          <td></td>
+          <td></td>
+          <td id="p1under"></td>
+          <td id="p1right"></td>
+          <td id="p1over"></td>
+          <td id="p2under"></td>
+          <td id="p2right"></td>
+          <td id="p2over"></td>
+          <td id="p3under"></td>
+          <td id="p3right"></td>
+          <td id="p3over"></td>
+        </tr> -->
+        
+      </tfoot>
+    </table>
+  </div>
+    <h2>Trumps</h2>
+    <p id="noneCount"></p>
+    <p id="clubsCount"></p>
+    <p id="spadesCount"></p>
+    <p id="diamondsCount"></p>
+    <p id="heartsCount"></p>
+
+  <h2>Guesses:</h2>
+  <h3 class="player1"></h3>
+  <p id="p1under"></p>
+  <p id="p1right"></p>
+  <p id="p1over"></p>
+  <h3 class="player2"></h3>
+  <p id="p2under"></p>
+  <p id="p2right"></p>
+  <p id="p2over"></p>
+</body>
+</html>
